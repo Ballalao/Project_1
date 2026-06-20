@@ -1,0 +1,14 @@
+train:
+  epochs: 20
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: adam
+
+model:
+  hidden_size: 128
+  dropout: 0.3
+
+data:
+  test_split: 0.2
+  val_split: 0.1
+  num_classes: 10
